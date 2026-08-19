@@ -311,7 +311,8 @@ if('IntersectionObserver' in window){document.documentElement.className+=' js';}
       <ul>
         <li><a href="#sobre">O laboratório</a></li>
         <li><a href="#eixos">Eixos</a></li>
-        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#projetos">Em andamento</a></li>
+        <li><a href="#finalizados">Finalizados</a></li>
         <li><a href="#trajetoria">Trajetória</a></li>
         <li><a href="#equipe">Equipe</a></li>
       </ul>
@@ -331,7 +332,7 @@ if('IntersectionObserver' in window){document.documentElement.className+=' js';}
         No IFCE Campus Maranguape, estudantes do ensino médio integrado e da graduação
         constroem tecnologia que responde a perguntas reais: como tornar uma avaliação
         acessível, como um acervo histórico vira dado, como a IA entra na sala de aula sem
-        apagar o pensamento crítico. Nove frentes de pesquisa ativas —
+        apagar o pensamento crítico. Quatro frentes de pesquisa em andamento e cinco já concluídas —
         e um laboratório onde exatas e humanidades trabalham na mesma bancada.
       </p>
       <div class="hero-cta">
@@ -349,7 +350,7 @@ if('IntersectionObserver' in window){document.documentElement.className+=' js';}
 <div class="stats">
   <div class="wrap">
     <div class="stats-in">
-      <div class="stat rv"><b>9</b><span>frentes de pesquisa ativas no ciclo 2025–2026</span></div>
+      <div class="stat rv"><b>4</b><span>frentes de pesquisa em andamento</span></div>
       <div class="stat rv c-lime"><b>16<i>+</i></b><span>edições da ONHB catalogadas em banco de dados relacional</span></div>
       <div class="stat rv"><b>2</b><span>grandes áreas: Ciências Exatas e da Terra + Multidisciplinar</span></div>
       <div class="stat rv"><b>2023</b><span>ano de consolidação do laboratório, ainda como LEIA</span></div>
@@ -444,11 +445,78 @@ if('IntersectionObserver' in window){document.documentElement.className+=' js';}
 <!-- ============ PROJETOS ============ -->
 <section id="projetos">
   <div class="wrap">
-    <p class="eyebrow rv c-teal">Frentes ativas · setembro/2025 – agosto/2026</p>
-    <h2 class="rv">Nove pesquisas em andamento</h2>
+    <p class="eyebrow rv c-teal">Em andamento</p>
+    <h2 class="rv">Quatro pesquisas em andamento</h2>
     <p class="lede rv" style="margin-bottom:44px">
-      Cada frente tem bolsista, orientação e cronograma próprios. Todas passaram por levantamento
-      bibliográfico, coleta de dados e produção de artigo submetido ao CONNEPI&nbsp;2026.
+      Cada frente tem bolsista, orientação e cronograma próprios, com registro mensal de
+      desenvolvimento e submissão de artigo ao final do ciclo.
+    </p>
+
+    <div class="cards">
+
+      <article class="card rv c-blue">
+        <div class="meta"><span class="chip on">Acessibilidade</span><span class="chip">Visão computacional</span></div>
+        <h3>Olhar Acessível: descrição automática de imagens</h3>
+        <p>
+          Descrição textual e em áudio de imagens do ambiente escolar para apoio a pessoas com
+          deficiência visual, usando modelos de visão e linguagem gratuitos (BLIP, LLaVA,
+          Florence-2) e síntese de voz livre, com banco de 200 a 300 imagens do campus e
+          avaliação participativa das descrições.
+        </p>
+        <div class="who"><span class="av">RE</span><span><strong>Rayssa Emelly Moura da Silva</strong>Técnico Integrado em Informática · PIBIC Jr · Bolsista CNPq</span></div>
+      </article>
+
+      <article class="card rv c-purple">
+        <div class="meta"><span class="chip on">Humanidades digitais</span><span class="chip">Django</span></div>
+        <h3>ONHB em dados</h3>
+        <p>
+          Plataforma web para sistematização e análise das questões da Olimpíada Nacional em
+          História do Brasil (2009–2024). Envolve matriz de categorização historiográfica —
+          temporalidade, tipo de fonte, habilidade cognitiva, sujeitos históricos —, banco
+          relacional em MySQL e aplicação em Python/Django com CRUD operacional e busca em
+          desenvolvimento.
+        </p>
+        <div class="who"><span class="av">LG</span><span><strong>Leandro Willyan Guimarães Gomes</strong>Técnico Integrado · PIBIC Jr · Cota Campus</span></div>
+      </article>
+
+      <article class="card rv c-lime">
+        <div class="meta"><span class="chip on">Nanofotônica</span><span class="chip">Deep learning</span></div>
+        <h3>LLM-Guided Design v2: design inverso de nanoestruturas ópticas</h3>
+        <p>
+          Agente que prediz geometria e dimensões ideais de nanoestruturas fotônicas a partir de
+          um perfil espectral alvo, treinado com simulações do COMSOL Multiphysics®. A v2 amplia
+          a base para cinco geometrias e para as respostas de absorção e extinção, e enfrenta a
+          não-unicidade do problema inverso com uma arquitetura de Rede Neural Tandem.
+        </p>
+        <div class="who"><span class="av">BI</span><span><strong>Breno Inácio Fialho de Assunção</strong>Engenharia de Telecomunicações · Bolsista FUNCAP/IFCE</span></div>
+      </article>
+
+      <article class="card rv c-teal">
+        <div class="meta"><span class="chip on">RAG</span><span class="chip">Chatbot</span></div>
+        <h3>Assistente Inteligente do IFCE Campus Maranguape</h3>
+        <p>
+          Chatbot acadêmico com Geração Aumentada por Recuperação sobre calendário, regimento,
+          ementas, normativas e editais do campus. Base vetorial gratuita (FAISS ou ChromaDB),
+          LLMs de camada livre e transparência obrigatória sobre a fonte de cada resposta,
+          com avaliação comparada ao atendimento humano da secretaria.
+        </p>
+        <div class="who"><span class="av">JK</span><span><strong>John Keyrrison Lima dos Santos</strong>Técnico Integrado · PIBIC Jr Ações Afirmativas · Cota Campus</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ============ FINALIZADOS ============ -->
+<section id="finalizados">
+  <div class="wrap">
+    <p class="eyebrow rv c-red">Concluídas · setembro/2025 – agosto/2026</p>
+    <h2 class="rv">Cinco pesquisas finalizadas</h2>
+    <p class="lede rv" style="margin-bottom:44px">
+      Frentes encerradas do ciclo anterior, todas com levantamento bibliográfico, coleta de
+      dados e artigo submetido ao CONNEPI&nbsp;2026.
     </p>
 
     <div class="cards">
@@ -464,19 +532,6 @@ if('IntersectionObserver' in window){document.documentElement.className+=' js';}
           testes funcionais concluídos.
         </p>
         <div class="who"><span class="av">JS</span><span><strong>José Sátiro de Lima</strong>Técnico Integrado em Informática · Bolsista CNPq/IFCE</span></div>
-      </article>
-
-      <article class="card rv c-purple">
-        <div class="meta"><span class="chip on">Humanidades digitais</span><span class="chip">Django</span></div>
-        <h3>ONHB em dados</h3>
-        <p>
-          Plataforma web para sistematização e análise das questões da Olimpíada Nacional em
-          História do Brasil (2009–2024). Envolve matriz de categorização historiográfica —
-          temporalidade, tipo de fonte, habilidade cognitiva, sujeitos históricos —, banco
-          relacional em MySQL e aplicação em Python/Django com CRUD operacional e busca em
-          desenvolvimento.
-        </p>
-        <div class="who"><span class="av">LG</span><span><strong>Leandro Willyan Guimarães Gomes</strong>Técnico Integrado · PIBIC Jr · Cota Campus</span></div>
       </article>
 
       <article class="card rv c-blue">
@@ -532,42 +587,6 @@ if('IntersectionObserver' in window){document.documentElement.className+=' js';}
         <div class="who"><span class="av">MY</span><span><strong>Maria Yasmim Teixeira Domingos</strong>Técnico Integrado · Iniciação Científica</span></div>
       </article>
 
-      <article class="card rv c-lime">
-        <div class="meta"><span class="chip on">Nanofotônica</span><span class="chip">Deep learning</span></div>
-        <h3>LLM-Guided Design v2: design inverso de nanoestruturas ópticas</h3>
-        <p>
-          Agente que prediz geometria e dimensões ideais de nanoestruturas fotônicas a partir de
-          um perfil espectral alvo, treinado com simulações do COMSOL Multiphysics®. A v2 amplia
-          a base para cinco geometrias e para as respostas de absorção e extinção, e enfrenta a
-          não-unicidade do problema inverso com uma arquitetura de Rede Neural Tandem.
-        </p>
-        <div class="who"><span class="av">BI</span><span><strong>Breno Inácio Fialho de Assunção</strong>Engenharia de Telecomunicações · Bolsista FUNCAP/IFCE</span></div>
-      </article>
-
-      <article class="card rv c-teal">
-        <div class="meta"><span class="chip on">RAG</span><span class="chip">Chatbot</span></div>
-        <h3>Assistente Inteligente do IFCE Campus Maranguape</h3>
-        <p>
-          Chatbot acadêmico com Geração Aumentada por Recuperação sobre calendário, regimento,
-          ementas, normativas e editais do campus. Base vetorial gratuita (FAISS ou ChromaDB),
-          LLMs de camada livre e transparência obrigatória sobre a fonte de cada resposta,
-          com avaliação comparada ao atendimento humano da secretaria.
-        </p>
-        <div class="who"><span class="av">JK</span><span><strong>John Keyrrison Lima dos Santos</strong>Técnico Integrado · PIBIC Jr Ações Afirmativas · Cota Campus</span></div>
-      </article>
-
-      <article class="card rv c-blue">
-        <div class="meta"><span class="chip on">Acessibilidade</span><span class="chip">Visão computacional</span></div>
-        <h3>Olhar Acessível: descrição automática de imagens</h3>
-        <p>
-          Descrição textual e em áudio de imagens do ambiente escolar para apoio a pessoas com
-          deficiência visual, usando modelos de visão e linguagem gratuitos (BLIP, LLaVA,
-          Florence-2) e síntese de voz livre, com banco de 200 a 300 imagens do campus e
-          avaliação participativa das descrições.
-        </p>
-        <div class="who"><span class="av">RE</span><span><strong>Rayssa Emelly Moura da Silva</strong>Técnico Integrado em Informática · PIBIC Jr · Bolsista CNPq</span></div>
-      </article>
-
     </div>
   </div>
 </section>
@@ -620,7 +639,7 @@ if('IntersectionObserver' in window){document.documentElement.className+=' js';}
         <div class="tl-year">2025 – 2026</div>
         <h3>O ciclo atual</h3>
         <p>
-          Nove frentes simultâneas de setembro de 2025 a agosto de 2026, sob o Edital nº 4/2025
+          Sete frentes simultâneas de setembro de 2025 a agosto de 2026, sob o Edital nº 4/2025
           PRPI/Reitoria-IFCE e o PIBIC Jr Ações Afirmativas, com apoio de <b>CNPq</b> e
           <b>FUNCAP</b>. Registro mensal de desenvolvimento por bolsista e submissão coletiva
           ao <b>CONNEPI 2026</b>.
@@ -704,7 +723,7 @@ if('IntersectionObserver' in window){document.documentElement.className+=' js';}
     <div class="cta rv">
       <h2>Quer fazer pesquisa no LEIAH?</h2>
       <p>
-        As nove frentes do ciclo 2025–2026 já estão com bolsista. Se você estuda no IFCE Campus
+        As quatro frentes em andamento já estão com bolsista. Se você estuda no IFCE Campus
         Maranguape e quer conduzir uma pesquisa própria — do levantamento bibliográfico ao artigo
         submetido — fale com a coordenação sobre as próximas seleções.
       </p>
@@ -734,7 +753,7 @@ if('IntersectionObserver' in window){document.documentElement.className+=' js';}
         <h4>Navegar</h4>
         <a href="#sobre">O laboratório</a>
         <a href="#eixos">Eixos de pesquisa</a>
-        <a href="#projetos">Frentes ativas</a>
+        <a href="#projetos">Em andamento</a>
         <a href="#trajetoria">Trajetória</a>
       </div>
       <div class="foot-col">
